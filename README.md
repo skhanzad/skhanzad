@@ -7,7 +7,6 @@ Thank you for visiting my GitHub page. I hope you find my projects and contribut
 
 Visit my github page: https://sourena-khanzadeh.com
 
-![snake gif](https://github.com/skhanzad/skhanzad/blob/output/ocean.svg)
 
 
 ### Languages
