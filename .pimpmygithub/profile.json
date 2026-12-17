@@ -1,0 +1,16 @@
+{
+  "user": "skhanzad",
+  "style": {
+    "theme": "twilight",
+    "accent": "#7951ed",
+    "order": [
+      "village",
+      "intro",
+      "stats",
+      "activity",
+      "banner"
+    ],
+    "hidden": [],
+    "font": "sans"
+  }
+}

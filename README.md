@@ -71,3 +71,16 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+
+<!-- pimpMyGithub:start -->
+<img src="./assets/village.svg" width="100%" alt="Pixel village grown from GitHub activity" />
+
+<img src="./assets/intro.svg" width="100%" alt="Hey, I'm Suren! Passionate about AI Agents and AI in general." />
+
+<img src="./assets/stats.svg" width="100%" alt="Public repositories, stars, followers and contributions" />
+
+<img src="./assets/activity.svg" width="100%" alt="GitHub contribution calendar" />
+
+<img src="./assets/banner.png" width="100%" alt="Profile banner" />
+<!-- pimpMyGithub:end -->
