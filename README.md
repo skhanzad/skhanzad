@@ -7,6 +7,15 @@ Thank you for visiting my GitHub page. I hope you find my projects and contribut
 
 Visit my github page: https://sourena-khanzadeh.com
 
+### 🎮 My game: VIRO
+
+[![A glowing swarm pouring through a toy clay city in VIRO](https://littledungeons.github.io/viro/img/hero.jpg)](https://littledungeons.github.io/viro/)
+
+You are the outbreak. Start with six infected, pour through a toy clay city, and go critical before the cure does. Written in Rust with wgpu, with the crowd simulated in compute shaders. Claude Code made parts of it.
+
+**[Play the first city free in your browser](https://littledungeons.github.io/viro/play/)** (needs WebGPU) · [Trailer](https://youtu.be/WofK3OUH3H0) · [All 5 cities, $20](https://payhip.com/b/HJtUT)
+
+
 
 
 ### Languages
